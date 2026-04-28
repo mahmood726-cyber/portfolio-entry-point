@@ -11,7 +11,7 @@
 
 `github.com/mahmood726-cyber` lists 561 public repositories with no curation. The profile page itself is anonymous: no display name, no bio, no avatar metadata, no profile README, no pinned repos. An outsider — academic peer, student, clinician, journal editor — who lands on the profile sees a flat reverse-chronological feed of cryptic repo names and bounces.
 
-A portfolio site does exist at `mahmood726-cyber.github.io` (live, served from the `mahmood726-cyber/mahmood726-cyber.github.io` repo, MIT-licensed, last pushed 2026-04-27) but is currently a flat searchable table with the heading *"Evidence Synthesis Portfolio · Mahmood Ahmad · Tahir Heart Institute · Live Project Dashboard"* and 172 "Ready" rows. It is a registry view, not a curated entry. It does not tell a story, does not foreground the unifying thread, and treats a 4-paper Pairwise70 atlas the same as a one-off utility.
+A portfolio site does exist at `mahmood726-cyber.github.io` (live, served from the `mahmood726-cyber/mahmood726-cyber.github.io` repo, MIT-licensed, last pushed 2026-04-27) but is currently a flat searchable table with the heading *"Evidence Synthesis Portfolio · Mahmood Ahmad · Tahir Heart Institute · Live Project Dashboard"* and 172 "Ready" rows. The existing site mentions Tahir but omits the Royal Free clinical role and the Makerere teaching role entirely. It is a registry view, not a curated entry. It does not tell a story, does not foreground the unifying thread, and treats a 4-paper Pairwise70 atlas the same as a one-off utility.
 
 The two surfaces — GitHub profile page and github.io site — are complementary front doors that are both under-curated.
 
@@ -64,7 +64,8 @@ GitHub Actions on push to `master` runs the build and pushes the README to the p
 ## 5. Information architecture
 
 ```
-HERO  ─ name · institution · 1-line mission · 3 stat-chips
+HERO  ─ name · two-line institutional byline · 1-line mission · 3 stat-chips
+       (byline:    Tahir Heart Institute  /  Royal Free Hospital, London)
        (stat-chips: # courses · # active students · # live tools)
 │
 ├─ §A  Teaching & Capacity (B — top of page, above fold)
@@ -111,7 +112,7 @@ ARAC is the only card cross-listed (teaching + atlases) — it is genuinely both
 
 ## 6. Voice
 
-- **Identity:** *Mahmood Ahmad — Tahir Heart Institute*, used openly. Already on the existing site, so this is keeping not adding.
+- **Identity:** *Mahmood Ahmad — Tahir Heart Institute (research / methods home) · Royal Free Hospital, London (cardiology specialist)*, used openly. Tahir is on the existing site already; Royal Free is new on this build. Makerere is a *teaching* affiliation, not employer — referred to in the About paragraph and in card copy ("Makerere PhD cohort"), not in the institutional byline.
 - **Hero tone:** warm-pedagogical, one human sentence. Not "platform" or "ecosystem".
 - **Card tone:** clinical-precise, one sentence each, no marketing words. AGENTS.md `No-Marketing Rule` applies: no "Global / Full / Complete / Integrated / Quantum / Grand Unified" without implementation that supports the claim *now*.
 - **No emojis** anywhere.
